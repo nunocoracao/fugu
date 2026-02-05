@@ -8,7 +8,7 @@ function generate (color1, color2, color3) {
 
     console.log(color1, color2, color3)
 
-    //https://lukapeharda.com/article/how-to-generate-a-full-Tailwind-CSS-palette-from-a-single-color/
+    //https://dev.to/lukapeharda/how-to-generate-a-full-tailwind-css-palette-from-a-single-color-1mb1
     //https://github.com/lukapeharda/tailwindcss-color-palette-generator/blob/main/src/PaletteGenerator.php
 
     const cd1 = colord("#"+color1);
